@@ -1,5 +1,6 @@
 # Table of Contents
-1. [Title 1](#Heading- 1)
+1. [Title 1](#Heading-1)
+
 # Heading 1
 Here is my heading one.
 
