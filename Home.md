@@ -17,7 +17,7 @@ Here is my heading two
 Here is my heading 3
 #### Heading 4
 <div align="left">
-    <a href = "https://www.youtube.com/watch?v=moZ7SVgwoZs">
-         <imgscr = "https://img.youtube.com/vi/moZ7SVgwoZs/0.jpeg" style=width:100%;">
+    <a href="https://www.youtube.com/watch?v=moZ7SVgwoZs">
+         <img src="https://img.youtube.com/vi/moZ7SVgwoZs/0.jpg" style="width:100%;">
     </a>
 </div>
